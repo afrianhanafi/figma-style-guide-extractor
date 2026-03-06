@@ -1,0 +1,14 @@
+{
+  "name": "figma-style-guide-extractor",
+  "version": "1.0.0",
+  "description": "Extracts text styles and colors from a selected artboard and generates a style guide",
+  "scripts": {
+    "build": "node esbuild.config.mjs && cp src/ui.html dist/ui.html",
+    "watch": "node esbuild.config.mjs --watch"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.100.0",
+    "esbuild": "^0.20.0",
+    "typescript": "^5.4.0"
+  }
+}
